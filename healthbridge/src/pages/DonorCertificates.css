@@ -1,0 +1,217 @@
+
+.certificates-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f1f8f8;
+  color: #263b3b;
+}
+
+.certificates-header {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+}
+
+.certificate-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #087f78;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.certificates-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #087f78;
+}
+
+.certificates-heading h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.certificates-heading p {
+  margin: 0;
+  color: #687878;
+}
+
+.certificates-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.donation-certificate-card {
+  position: relative;
+  background: white;
+  border: 2px solid #d4e9e7;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 5px 18px rgba(0, 70, 65, 0.08);
+  text-align: center;
+}
+
+.certificate-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #087f78;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.certificate-valid {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #16834b;
+  font-size: 12px;
+}
+
+.donation-certificate-card h2 {
+  margin: 25px 0 8px;
+  font-size: 20px;
+  color: #244b49;
+}
+
+.certificate-presented {
+  color: #718080;
+  margin: 12px 0 5px;
+}
+
+.donation-certificate-card h3 {
+  color: #087f78;
+  font-size: 23px;
+  margin: 8px 0 15px;
+  overflow-wrap: anywhere;
+}
+
+.certificate-unit {
+  display: inline-block;
+  padding: 9px 18px;
+  border-radius: 25px;
+  background: #fff0f0;
+  color: #c83c46;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.certificate-details {
+  text-align: left;
+  border-top: 1px solid #e5eeee;
+  padding-top: 12px;
+}
+
+.certificate-details p {
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.certificate-details strong {
+  color: #344f4e;
+}
+
+.certificate-qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 18px 0;
+  color: #687878;
+  font-size: 12px;
+}
+
+.certificate-qr img {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+}
+
+.certificate-download-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  border-radius: 9px;
+  padding: 13px;
+  background: #087f78;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.certificate-download-btn:hover {
+  background: #05645f;
+}
+
+.certificate-message,
+.certificate-empty,
+.certificate-error {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 35px;
+  text-align: center;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 70, 65, 0.07);
+}
+
+.certificate-empty svg {
+  color: #087f78;
+}
+
+.certificate-empty h2 {
+  color: #244b49;
+}
+
+.certificate-empty p {
+  color: #687878;
+  line-height: 1.6;
+}
+
+.certificate-error {
+  color: #b42332;
+}
+
+.certificate-error button {
+  display: block;
+  margin: 18px auto 0;
+  padding: 10px 20px;
+  background: #087f78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .certificates-page {
+    padding: 18px 12px;
+  }
+
+  .certificates-heading h1 {
+    font-size: 21px;
+  }
+
+  .certificates-heading p {
+    font-size: 13px;
+  }
+
+  .donation-certificate-card {
+    padding: 18px;
+  }
+}

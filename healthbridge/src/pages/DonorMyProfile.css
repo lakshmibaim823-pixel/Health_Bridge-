@@ -1,0 +1,292 @@
+.donor-profile-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f1f6fb;
+}
+
+.donor-profile-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.donor-profile-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  border: none;
+  background: transparent;
+  color: #0877a9;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.donor-profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.donor-profile-header h1 {
+  color: #183b5b;
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.donor-profile-header p {
+  color: #718096;
+  margin: 0;
+}
+
+.donor-profile-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #d5e3ef;
+  border-radius: 9px;
+  background: white;
+  color: #0877a9;
+  cursor: pointer;
+}
+
+.donor-profile-banner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #087fae, #07518d);
+  color: white;
+}
+
+.donor-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.17);
+}
+
+.donor-profile-banner h2 {
+  margin: 0 0 6px;
+  font-size: 23px;
+}
+
+.donor-profile-banner p {
+  margin: 0;
+  color: #dceefa;
+}
+
+.donor-profile-blood-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  padding: 10px 15px;
+  border-radius: 9px;
+  background: white;
+  color: #0877a9;
+  font-weight: 750;
+}
+
+.donor-profile-card {
+  padding: 28px;
+  border: 1px solid #e0eaf3;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 18px rgba(25, 55, 85, 0.05);
+}
+
+.donor-profile-card h2 {
+  margin: 0 0 25px;
+  color: #183b5b;
+  font-size: 21px;
+}
+
+.donor-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px;
+}
+
+.donor-profile-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  color: #0877a9;
+}
+
+.donor-profile-field span {
+  display: block;
+  margin-bottom: 7px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.donor-profile-field strong {
+  display: block;
+  color: #263e55;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.donor-profile-loading {
+  padding: 50px;
+  border-radius: 12px;
+  background: white;
+  text-align: center;
+  color: #718096;
+}
+
+.donor-profile-error {
+  padding: 13px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 700px) {
+  .donor-profile-page {
+    padding: 20px 14px;
+  }
+
+  .donor-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donor-profile-banner {
+    flex-wrap: wrap;
+  }
+
+  .donor-profile-blood-badge {
+    margin-left: 0;
+  }
+
+  .donor-profile-header h1 {
+    font-size: 23px;
+  }
+}
+
+
+.donor-profile-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.donor-profile-card-heading h2 {
+  margin: 0;
+}
+
+.donor-profile-edit,
+.donor-profile-save,
+.donor-profile-cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.donor-profile-edit,
+.donor-profile-save {
+  background: #0877a9;
+  color: white;
+}
+
+.donor-profile-cancel {
+  background: #e8eef4;
+  color: #263e55;
+}
+
+.donor-profile-edit:disabled,
+.donor-profile-save:disabled,
+.donor-profile-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.donor-profile-edit-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.donor-profile-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.donor-profile-edit-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #52677b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.donor-profile-edit-grid input,
+.donor-profile-edit-grid select,
+.donor-profile-edit-grid textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d5e3ef;
+  border-radius: 9px;
+  background: white;
+  color: #263e55;
+  font: inherit;
+  outline: none;
+}
+
+.donor-profile-edit-grid input:focus,
+.donor-profile-edit-grid select:focus,
+.donor-profile-edit-grid textarea:focus {
+  border-color: #0877a9;
+  box-shadow: 0 0 0 3px rgba(8, 119, 169, 0.1);
+}
+
+.donor-profile-edit-grid textarea {
+  resize: vertical;
+}
+
+.donor-profile-email-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.donor-profile-success {
+  padding: 13px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  background: #dcfce7;
+  color: #166534;
+}
+
+@media (max-width: 700px) {
+  .donor-profile-edit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donor-profile-card-heading {
+    align-items: flex-start;
+  }
+}

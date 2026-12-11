@@ -1,0 +1,573 @@
+/* =================================
+   HEALTHBRIDGE - BLOOD REQUESTS
+================================= */
+
+.hospital-blood-page {
+  min-height: 100vh;
+  background: #f2f6fc;
+  padding: 35px 25px;
+  color: #1e3553;
+  font-family: Arial, sans-serif;
+}
+
+.hospital-blood-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* BACK BUTTON */
+
+.blood-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 17px;
+  background: white;
+  color: #155e91;
+  border: 1px solid #d9e6f2;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: 0.2s;
+}
+
+.blood-back-button:hover {
+  background: #eaf4ff;
+}
+
+/* HEADER */
+
+.blood-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 27px;
+}
+
+.blood-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.blood-heading-icon {
+  width: 57px;
+  height: 57px;
+  background: #dceeff;
+  color: #087eaa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.blood-heading h1 {
+  color: #123c69;
+  font-size: 30px;
+  margin: 0 0 7px;
+  font-weight: 750;
+}
+
+.blood-heading p {
+  color: #64748b;
+  font-size: 15px;
+  margin: 0;
+}
+
+.blood-refresh-button {
+  width: 45px;
+  height: 45px;
+  background: white;
+  border: 1px solid #dce7f2;
+  border-radius: 11px;
+  color: #087eaa;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blood-refresh-button:hover {
+  background: #eaf4ff;
+}
+
+/* SUMMARY */
+
+.blood-summary {
+  background: linear-gradient(110deg, #087eaa, #164e91);
+  padding: 25px 30px;
+  border-radius: 16px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  box-shadow: 0 5px 18px rgba(8, 126, 170, 0.15);
+}
+
+.blood-summary span {
+  font-size: 15px;
+  color: #e0f2fe;
+}
+
+.blood-summary h2 {
+  font-size: 34px;
+  margin: 8px 0 0;
+}
+
+/* LIST HEADER */
+
+.blood-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.blood-list-heading h2 {
+  color: #123c69;
+  font-size: 23px;
+  margin: 0 0 7px;
+}
+
+.blood-list-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* CREATE BUTTON */
+
+.blood-create-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: #087eaa;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.blood-create-button:hover {
+  background: #075985;
+  transform: translateY(-1px);
+}
+
+/* REQUEST LIST */
+
+.blood-request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+/* REQUEST CARD */
+
+.blood-request-card {
+  background: white;
+  border: 1px solid #dce7f2;
+  border-radius: 16px;
+  padding: 25px 27px;
+  box-shadow: 0 4px 15px rgba(30, 60, 90, 0.055);
+  transition: 0.25s;
+  position: relative;
+  overflow: hidden;
+}
+
+.blood-request-card:hover {
+  box-shadow: 0 8px 24px rgba(30, 60, 90, 0.10);
+  transform: translateY(-2px);
+}
+
+.blood-request-card:has(.blood-status.completed) {
+  border-left: 5px solid #16a34a;
+}
+
+/* CARD TOP */
+
+.blood-request-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.blood-group-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 53px;
+  padding: 7px 12px;
+  background: #fff0f0;
+  color: #c62828;
+  border: 1px solid #ffd3d3;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+
+.blood-request-top h3 {
+  color: #123c69;
+  font-size: 24px;
+  font-weight: 750;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+/* STATUS BADGES */
+
+.blood-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 17px;
+  min-width: 110px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.blood-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+.blood-status.pending {
+  background: #fff4d6;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.blood-status.accepted {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: 1px solid #93c5fd;
+}
+
+.blood-status.rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+
+/* DETAILS GRID */
+
+.blood-request-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 35px;
+  padding: 20px;
+  background: #f7faff;
+  border: 1px solid #e6eef7;
+  border-radius: 12px;
+}
+
+.blood-request-details > div {
+  display: grid;
+  grid-template-columns: 23px 1fr;
+  align-items: center;
+  column-gap: 9px;
+  row-gap: 5px;
+}
+
+.blood-request-details svg {
+  color: #087eaa;
+  grid-row: span 2;
+}
+
+.blood-request-details span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.blood-request-details strong {
+  color: #263f5b;
+  font-size: 15px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+/* VERIFIED UNITS */
+
+.blood-verified-progress {
+  margin-top: 20px;
+}
+
+.blood-verified-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.blood-verified-heading strong {
+  font-size: 14px;
+  color: #334e68;
+}
+
+.blood-verified-heading .verified-value {
+  color: #15803d;
+}
+
+.blood-progress-track {
+  height: 9px;
+  background: #e5edf5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.blood-progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+/* RESPONSE COUNT */
+
+.blood-response-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 19px;
+}
+
+.blood-response-count svg {
+  color: #087eaa;
+}
+
+/* COMPLETION MESSAGE */
+
+.blood-completion-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  padding: 13px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 650;
+  margin-top: 17px;
+}
+
+/* RESPONSE BUTTON */
+
+.blood-view-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 21px;
+  padding: 12px 20px;
+  background: #e7f2ff;
+  color: #075985;
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.blood-view-button:hover {
+  background: #087eaa;
+  color: white;
+  border-color: #087eaa;
+}
+
+/* EMPTY AND ERROR */
+
+.blood-empty {
+  background: white;
+  padding: 45px 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #64748b;
+  border: 1px solid #e2eaf3;
+}
+
+.blood-empty h3 {
+  color: #123c69;
+  font-size: 21px;
+}
+
+.blood-empty .blood-create-button {
+  margin-top: 15px;
+}
+
+.blood-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 14px 17px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .hospital-blood-page {
+    padding: 20px 13px;
+  }
+
+  .blood-heading h1 {
+    font-size: 24px;
+  }
+
+  .blood-heading p {
+    font-size: 13px;
+  }
+
+  .blood-heading-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .blood-list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .blood-request-card {
+    padding: 19px;
+  }
+
+  .blood-request-top h3 {
+    font-size: 21px;
+  }
+
+  .blood-request-details {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    padding: 15px;
+  }
+
+  .blood-status {
+    min-width: 95px;
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  .blood-view-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .blood-request-top {
+    flex-direction: column;
+  }
+
+  .blood-page-header {
+    align-items: flex-start;
+  }
+
+  .blood-heading {
+    gap: 10px;
+  }
+}
+
+/* URGENCY LABEL AND BADGES */
+
+.blood-urgency-detail {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start !important;
+  gap: 9px !important;
+}
+
+.blood-urgency-detail span {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.blood-urgency-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 95px;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.5px;
+}
+
+/* CRITICAL */
+
+.blood-urgency-badge.critical {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+
+/* HIGH */
+
+.blood-urgency-badge.high {
+  background: #ffedd5;
+  color: #c2410c;
+  border: 1px solid #fdba74;
+}
+
+/* NORMAL */
+
+.blood-urgency-badge.normal {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+/* Segregated request sections */
+
+.blood-request-section {
+  margin-bottom: 35px;
+}
+
+.blood-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2eaf3;
+}
+
+.blood-section-heading h2 {
+  font-size: 21px;
+  color: #123c69;
+  margin: 0;
+}
+
+.blood-section-heading span {
+  background: #e2efff;
+  color: #075985;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.blood-request-section .blood-request-card {
+  margin-bottom: 18px;
+}

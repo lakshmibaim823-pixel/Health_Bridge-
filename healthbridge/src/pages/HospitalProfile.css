@@ -1,0 +1,174 @@
+
+.hospital-profile-page {
+  min-height: 100vh;
+  background: #f3f7fc;
+  padding: 35px 25px;
+  color: #17365d;
+  font-family: Arial, sans-serif;
+}
+
+.hospital-profile-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.hospital-profile-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #2878b8;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 28px;
+}
+
+.hospital-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.hospital-profile-header-icon {
+  background: #e1effb;
+  color: #2878b8;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.hospital-profile-header h1 {
+  margin: 0 0 7px;
+  font-size: 27px;
+}
+
+.hospital-profile-header p {
+  margin: 0;
+  color: #71839a;
+}
+
+.hospital-profile-refresh {
+  margin-left: auto;
+  border: none;
+  background: white;
+  color: #2878b8;
+  padding: 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.hospital-profile-card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(20, 55, 90, 0.06);
+}
+
+.hospital-profile-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hospital-profile-card-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #2878b8;
+}
+
+.hospital-profile-card-heading h2 {
+  color: #17365d;
+  font-size: 22px;
+}
+
+.hospital-profile-status {
+  background: #e0f7e9;
+  color: #16733a;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.hospital-profile-description {
+  color: #71839a;
+  margin-bottom: 28px;
+}
+
+.hospital-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.hospital-profile-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #e2eaf3;
+  border-radius: 11px;
+  min-width: 0;
+}
+
+.hospital-profile-item-icon {
+  color: #2878b8;
+  background: #eaf4fc;
+  padding: 11px;
+  border-radius: 9px;
+  display: flex;
+  flex-shrink: 0;
+}
+
+.hospital-profile-item span {
+  display: block;
+  color: #71839a;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.hospital-profile-item strong {
+  display: block;
+  color: #17365d;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.hospital-profile-message,
+.hospital-profile-error {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hospital-profile-error {
+  color: #b42318;
+  background: #fff0f0;
+}
+
+@media (max-width: 650px) {
+  .hospital-profile-page {
+    padding: 22px 14px;
+  }
+
+  .hospital-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hospital-profile-card {
+    padding: 18px;
+  }
+
+  .hospital-profile-header h1 {
+    font-size: 22px;
+  }
+
+  .hospital-profile-card-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

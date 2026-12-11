@@ -1,0 +1,286 @@
+
+.donor-responses-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f1f6fb;
+}
+
+.donor-responses-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.donor-responses-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #0877a9;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.donor-responses-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.donor-responses-header h1 {
+  color: #183b5b;
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.donor-responses-header p {
+  color: #718096;
+  margin: 0;
+}
+
+.donor-responses-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #d5e3ef;
+  border-radius: 9px;
+  background: white;
+  color: #0877a9;
+  cursor: pointer;
+}
+
+.donor-responses-list {
+  display: grid;
+  gap: 20px;
+}
+
+.donor-response-item {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e1eaf2;
+  box-shadow: 0 5px 18px rgba(25, 55, 85, 0.05);
+}
+
+.donor-response-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.donor-response-blood {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 7px;
+  background: #e6f2fb;
+  color: #0877a9;
+  font-weight: 750;
+}
+
+.donor-response-top h2 {
+  margin: 10px 0 5px;
+  color: #183b5b;
+  font-size: 22px;
+}
+
+.donor-response-top p {
+  color: #718096;
+  margin: 0;
+}
+
+.donor-response-status {
+  height: fit-content;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.donor-response-status.accepted {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.donor-response-status.pending {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.donor-response-status.rejected {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.donor-response-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.donor-response-details > div {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 5px 9px;
+  color: #64819a;
+}
+
+.donor-response-details strong {
+  grid-column: 2;
+  color: #263e55;
+  overflow-wrap: anywhere;
+}
+
+.donor-response-journey {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f0f6fb;
+  color: #0877a9;
+  text-transform: capitalize;
+}
+
+.donor-response-journey p {
+  margin: 5px 0 0;
+  color: #52677c;
+}
+
+.donor-response-track {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 18px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #0877a9;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.donor-response-completed,
+.donor-response-rejected {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 16px;
+  padding: 13px;
+  border-radius: 9px;
+  font-weight: 650;
+}
+
+.donor-response-completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.donor-response-rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.donor-responses-empty {
+  padding: 55px 20px;
+  background: white;
+  border-radius: 14px;
+  text-align: center;
+  color: #718096;
+}
+
+.donor-responses-empty h2 {
+  color: #183b5b;
+}
+
+.donor-responses-empty button {
+  margin-top: 12px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0877a9;
+  color: white;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.donor-responses-error {
+  padding: 13px;
+  margin-bottom: 18px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 9px;
+}
+
+@media (max-width: 700px) {
+  .donor-responses-page {
+    padding: 20px 14px;
+  }
+
+  .donor-responses-header h1 {
+    font-size: 23px;
+  }
+
+  .donor-response-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.donor-start-journey {
+  background: #087f78 !important;
+}
+
+.donor-start-journey:hover {
+  background: #05645f !important;
+}
+
+.donor-start-journey:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.donor-responses-success {
+  padding: 13px 16px;
+  margin: 15px 0;
+  background: #e8f7ed;
+  border: 1px solid #a8dfba;
+  color: #176c3a;
+  border-radius: 9px;
+}
+
+.donor-response-arrived {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  background: #e8f7ed;
+  color: #176c3a;
+}
+
+.donor-response-arrived p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+.donor-response-pending {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding: 13px;
+  background: #fff8e6;
+  color: #946200;
+  border-radius: 9px;
+}

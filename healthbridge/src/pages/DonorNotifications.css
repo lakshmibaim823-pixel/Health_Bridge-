@@ -1,0 +1,228 @@
+
+.donor-notifications-page {
+  min-height: 100vh;
+  padding: 30px 22px;
+  background: #f3f7fc;
+  color: #17365d;
+}
+
+.donor-notifications-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.donor-notifications-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  padding: 8px 0;
+  border: none;
+  background: transparent;
+  color: #1768b2;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.donor-notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.donor-notifications-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.donor-notifications-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: #e1efff;
+  color: #1768b2;
+}
+
+.donor-notifications-title h1 {
+  margin: 0 0 7px;
+  font-size: 27px;
+}
+
+.donor-notifications-title p {
+  margin: 0;
+  color: #71839a;
+}
+
+.donor-notifications-refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px;
+  border: 1px solid #d6e1ed;
+  border-radius: 8px;
+  background: white;
+  color: #1768b2;
+  cursor: pointer;
+}
+
+.donor-notifications-summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.donor-notifications-summary > div {
+  padding: 22px;
+  border: 1px solid #e4edf6;
+  border-radius: 12px;
+  background: white;
+}
+
+.donor-notifications-summary span {
+  color: #71839a;
+  font-size: 14px;
+}
+
+.donor-notifications-summary h2 {
+  margin: 10px 0 0;
+  font-size: 28px;
+}
+
+.donor-notifications-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.donor-notifications-list-heading h2 {
+  font-size: 20px;
+}
+
+.donor-notifications-list-heading button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1768b2;
+  color: white;
+  cursor: pointer;
+}
+
+.donor-notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.donor-notification-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #e4edf6;
+  border-radius: 12px;
+  background: white;
+}
+
+.donor-notification-card.unread {
+  border-left: 4px solid #1768b2;
+  background: #edf6ff;
+}
+
+.donor-notification-icon {
+  color: #1768b2;
+}
+
+.donor-notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.donor-notification-content h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.donor-notification-content p {
+  margin: 0 0 10px;
+  color: #61758c;
+  font-size: 14px;
+}
+
+.donor-notification-content span {
+  color: #8190a2;
+  font-size: 12px;
+}
+
+.donor-mark-read-button {
+  padding: 9px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #1768b2;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.donor-notifications-empty {
+  padding: 55px 20px;
+  border-radius: 12px;
+  background: white;
+  color: #71839a;
+  text-align: center;
+}
+
+.donor-notifications-empty svg {
+  color: #328bd0;
+}
+
+.donor-notifications-empty h3 {
+  color: #17365d;
+}
+
+.donor-notifications-error {
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background: #fff0ef;
+  color: #b42318;
+}
+
+@media (max-width: 600px) {
+  .donor-notifications-page {
+    padding: 20px 12px;
+  }
+
+  .donor-notifications-title h1 {
+    font-size: 22px;
+  }
+
+  .donor-notifications-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .donor-notification-card {
+    flex-wrap: wrap;
+  }
+
+  .donor-mark-read-button {
+    margin-left: 36px;
+  }
+
+  .donor-notifications-list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

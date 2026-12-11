@@ -1,0 +1,234 @@
+
+/* Hospital Notifications Page */
+
+.hospital-notifications-page {
+  min-height: 100vh;
+  background: #f4f8fc;
+  padding: 35px 25px;
+  color: #17324d;
+  font-family: Arial, sans-serif;
+}
+
+.hospital-notifications-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+/* Back Button */
+
+.hospital-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #347da8;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Header */
+
+.hospital-notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.hospital-notification-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hospital-notification-heading > svg {
+  color: #347da8;
+}
+
+.hospital-notification-heading h1 {
+  margin: 0 0 7px;
+  font-size: 28px;
+}
+
+.hospital-notification-heading p {
+  margin: 0;
+  color: #718096;
+}
+
+.hospital-refresh-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: white;
+  color: #347da8;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+/* Statistics */
+
+.hospital-notification-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.hospital-stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.hospital-stat-card span {
+  color: #718096;
+  font-size: 14px;
+}
+
+.hospital-stat-card h2 {
+  margin: 10px 0 0;
+  font-size: 30px;
+}
+
+/* Notification List Heading */
+
+.hospital-notification-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.hospital-notification-list-header h2 {
+  font-size: 20px;
+}
+
+.hospital-notification-list-header button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: #2676a5;
+  cursor: pointer;
+}
+
+/* Empty State */
+
+.hospital-empty-notifications {
+  background: white;
+  border-radius: 15px;
+  padding: 55px 20px;
+  text-align: center;
+  color: #718096;
+}
+
+.hospital-empty-notifications svg {
+  color: #347da8;
+}
+
+.hospital-empty-notifications h3 {
+  color: #263b50;
+  margin-bottom: 5px;
+}
+
+/* Notification Cards */
+
+.hospital-notification-items {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hospital-notification-card {
+  background: white;
+  padding: 20px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.hospital-notification-card.unread {
+  border-left: 4px solid #347da8;
+  background: #fafdff;
+}
+
+.hospital-notification-icon {
+  color: #347da8;
+}
+
+.hospital-notification-content {
+  flex: 1;
+}
+
+.hospital-notification-content h3 {
+  margin: 0 0 7px;
+  font-size: 16px;
+}
+
+.hospital-notification-content p {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.hospital-notification-content small {
+  color: #94a3b8;
+}
+
+/* Mark as Read */
+
+.hospital-mark-read-button {
+  background: #eaf4fb;
+  color: #2676a5;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+
+.hospital-mark-read-button:hover {
+  background: #d8eafa;
+}
+
+/* Error */
+
+.hospital-notification-error {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+  .hospital-notifications-page {
+    padding: 22px 14px;
+  }
+
+  .hospital-notification-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hospital-notification-heading h1 {
+    font-size: 22px;
+  }
+
+  .hospital-notification-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .hospital-mark-read-button {
+    margin-left: 38px;
+  }
+}
